@@ -1,2 +1,21 @@
 .DS_Store
 *.md
+
+# Python cache artifacts
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Data and logs
+logs/
+data/raw/
+data/processed/
+data/vectorstore/
